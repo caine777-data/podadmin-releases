@@ -1,7 +1,7 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "url": "https://github.com/caine777-data/podadmin-releases/releases/latest",
-  "notes": "correctif_onglet_video+UI_onglet_IA",
+  "notes": "optimisation",
   "version_minimale": "",
   "obligatoire": false
 }
