@@ -1,8 +1,8 @@
 {
-  "version": "1.20.1",
+  "version": "1.20.2",
   "url": "https://github.com/caine777-data/podadmin-releases/releases/latest",
-  "notes": "Essai de la mise a jour en un clic.",
+  "notes": "Mise a jour en un clic plus fiable.",
   "version_minimale": "",
   "obligatoire": false,
-  "sha256": "0ed917dd19a6c5f9cdf278a431cb40f319159ede092a43c2d85461dcfb216b4e"
+  "sha256": "40e2a13386a60c56be28eb04757130fc2a10e44b389b5af97938441888e5a5dd"
 }
